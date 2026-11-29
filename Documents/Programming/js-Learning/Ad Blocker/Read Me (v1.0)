@@ -1,0 +1,56 @@
+# Ad Shield 🛡️
+
+A simple Chrome extension project I'm building while learning HTML, CSS, and JavaScript.
+
+## Version 1.0 — UI Prototype
+
+This is the first version of Ad Shield. It focuses on designing the extension popup and creating the initial Chrome extension structure.
+
+### Current Features
+
+- Chrome Extension Manifest V3
+- Custom Ad Shield popup layout
+- CSS-styled ON/OFF toggle
+- Initial statistics section layout
+
+### Built With
+
+- HTML
+- CSS
+- Chrome Extension Manifest V3
+
+### Project Structure
+
+```text
+ad-shield/
+├── manifest.json
+├── popup.html
+├── popup.css
+└── README.md
+```
+
+### Installation
+
+1. Clone or download this repository.
+2. Open Google Chrome.
+3. Navigate to `chrome://extensions`.
+4. Enable **Developer mode**.
+5. Click **Load unpacked**.
+6. Select the `ad-shield` project folder.
+7. Click the Ad Shield extension icon to view the popup.
+
+### Current Status
+
+This version is a UI prototype. The toggle and statistics are not connected to ad-blocking functionality yet.
+
+### Future Plans
+
+- Make the toggle functional
+- Add a domain blocklist
+- Block matching network requests
+- Display real blocking statistics
+- Add extension settings
+
+---
+
+Created as my first step toward building a functional ad blocker.
